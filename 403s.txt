@@ -1,0 +1,17 @@
+160: if (blockedIp) return res.status(403).json({ error: 'You are blocked by Admin', blocked: true, reason: blockedIp.reason });
+164: if (blockedUser) return res.status(403).json({ error: 'You are blocked by Admin', blocked: true, reason: blockedUser.reason });
+171: return res.status(403).json({ error: 'Admin froze the app', frozen: true });
+403: }
+430: if (!key || (key !== img.password && key !== '0000000000')) return res.status(403).json({ error: 'Password required' });
+668: if (img.password) { const k = req.query.key; if (!k || (k !== img.password && k !== '0000000000')) return res.status(403).json({ error: 'Password required' }); }
+723: if (i.password && i.password !== password) return res.status(403).json({ error: 'Wrong password' });
+732: else res.status(403).json({ error: 'Wrong password' });
+809: if (f && f.password && f.password !== password) return res.status(403).json({ error: 'Wrong password' });
+818: else res.status(403).json({ error: 'Wrong password' });
+1280: if (req.headers['x-admin'] !== 'true') return res.status(403).json({ error: 'Unauthorized' });
+1288: if (req.headers['x-admin'] !== 'true') return res.status(403).json({ error: 'Unauthorized' });
+1294: if (req.headers['x-admin'] !== 'true' && req.path !== '/api/admin/block_ip') return res.status(403).json({ error: 'Unauthorized' });
+1302: if (req.headers['x-admin'] !== 'true') return res.status(403).json({ error: 'Unauthorized' });
+1308: if (req.headers['x-admin'] !== 'true') return res.status(403).json({ error: 'Unauthorized' });
+1314: if (req.headers['x-admin'] !== 'true') return res.status(403).json({ error: 'Unauthorized' });
+1334: if (req.headers['x-admin'] !== 'true') return res.status(403).json({ error: 'Unauthorized' });
